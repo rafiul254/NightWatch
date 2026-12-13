@@ -1,6 +1,6 @@
 # NightWatch
 
-**Byte City · Mission 01 — Night Watch**  
+**Byte City · Ai Hackathon — Night Watch**  
 A deterministic Python API for processing synthetic banking events, applying live spoken fraud rules, and returning ledger-aware decisions.
 
 > All customers, accounts, events, and transactions in this project are synthetic. NightWatch does not connect to a real bank or payment rail.
